@@ -1,6 +1,6 @@
 // Service worker: deja la app abrir aunque no haya señal.
 // Los datos NUNCA se guardan acá: siempre van a la base de datos.
-const CACHE = 'combustible-v6';
+const CACHE = 'combustible-v7';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'config.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
